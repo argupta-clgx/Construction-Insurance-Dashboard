@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  dashboard:
+    build: .
+    ports:
+      - "4000:4000"
+    env_file:
+      - ./docs/.env
+    restart: unless-stopped

@@ -1,0 +1,22 @@
+node_modules
+docs/node_modules/
+
+# Environment / secrets — NEVER commit these
+docs/.env
+.env
+*.env
+
+# Excel outputs (regenerate on demand)
+docs/*.xlsx
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code personal settings
+.vscode/settings.json
+.vscode/launch.json

@@ -1,0 +1,21 @@
+{
+  "servers": {
+    "jira-atlassian": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:\\Users\\argupta\\AppData\\Roaming\\npm\\node_modules\\mcp-atlassian\\dist\\index.js"
+      ],
+      "env": {
+        "ATLASSIAN_BASE_URL": "https://corelogic-asia.atlassian.net",
+        "ATLASSIAN_EMAIL": "argupta@cotality.com",
+        "ATLASSIAN_API_TOKEN": "${env:ATLASSIAN_API_TOKEN}"
+      }
+    },
+    "sm-dashboard": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["C:\\Work\\BMAD\\mcp-server.js"]
+    }
+  }
+}
